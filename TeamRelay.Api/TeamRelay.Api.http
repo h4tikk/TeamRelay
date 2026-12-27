@@ -1,0 +1,6 @@
+@TeamRelay.Api_HostAddress = http://localhost:5091
+
+GET {{TeamRelay.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###

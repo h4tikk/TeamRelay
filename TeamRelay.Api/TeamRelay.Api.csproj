@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Modules/TeamRelay.Communications/Infrastructure/TeamRelay.Communications.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Communications/Api/TeamRelay.Communications.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Documents/Infrastructure/TeamRelay.Documents.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Documents/Api/TeamRelay.Documents.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Identity/Infrastructure/TeamRelay.Identity.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Identity/Api/TeamRelay.Identity.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Integrations/Infrastructure/TeamRelay.Integrations.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Integrations/Api/TeamRelay.Integrations.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Payments/Infrastructure/TeamRelay.Payments.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Payments/Api/TeamRelay.Payments.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Ticketing/Infrastructure/TeamRelay.Ticketing.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Ticketing/Api/TeamRelay.Ticketing.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.WorkManagement/Infrastructure/TeamRelay.WorkManagement.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.WorkManagement/Api/TeamRelay.WorkManagement.Api.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Workforce/Infrastructure/TeamRelay.Workforce.Infrastructure.csproj" />
+    <ProjectReference Include="../Modules/TeamRelay.Workforce/Api/TeamRelay.Workforce.Api.csproj" />
+  </ItemGroup>
+</Project>

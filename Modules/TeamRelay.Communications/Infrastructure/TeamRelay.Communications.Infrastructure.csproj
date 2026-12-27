@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Application/TeamRelay.Communications.Application.csproj" />
+    <ProjectReference Include="../Domain/TeamRelay.Communications.Domain.csproj" />
+  </ItemGroup>
+</Project>

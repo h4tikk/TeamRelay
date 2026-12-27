@@ -1,0 +1,59 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/TeamRelay.BuildingBlocks/TeamRelay.BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Communications/">
+    <Project Path="Modules/TeamRelay.Communications/Domain/TeamRelay.Communications.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Communications/Application/TeamRelay.Communications.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Communications/Infrastructure/TeamRelay.Communications.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Communications/Api/TeamRelay.Communications.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Documents/">
+    <Project Path="Modules/TeamRelay.Documents/Domain/TeamRelay.Documents.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Documents/Application/TeamRelay.Documents.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Documents/Infrastructure/TeamRelay.Documents.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Documents/Api/TeamRelay.Documents.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Identity/">
+    <Project Path="Modules/TeamRelay.Identity/Domain/TeamRelay.Identity.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Identity/Application/TeamRelay.Identity.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Identity/Infrastructure/TeamRelay.Identity.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Identity/Api/TeamRelay.Identity.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Integrations/">
+    <Project Path="Modules/TeamRelay.Integrations/Domain/TeamRelay.Integrations.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Integrations/Application/TeamRelay.Integrations.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Integrations/Infrastructure/TeamRelay.Integrations.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Integrations/Api/TeamRelay.Integrations.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Payments/">
+    <Project Path="Modules/TeamRelay.Payments/Domain/TeamRelay.Payments.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Payments/Application/TeamRelay.Payments.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Payments/Infrastructure/TeamRelay.Payments.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Payments/Api/TeamRelay.Payments.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Ticketing/">
+    <Project Path="Modules/TeamRelay.Ticketing/Domain/TeamRelay.Ticketing.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Ticketing/Application/TeamRelay.Ticketing.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Ticketing/Infrastructure/TeamRelay.Ticketing.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Ticketing/Api/TeamRelay.Ticketing.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.WorkManagement/">
+    <Project Path="Modules/TeamRelay.WorkManagement/Domain/TeamRelay.WorkManagement.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.WorkManagement/Application/TeamRelay.WorkManagement.Application.csproj" />
+    <Project Path="Modules/TeamRelay.WorkManagement/Infrastructure/TeamRelay.WorkManagement.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.WorkManagement/Api/TeamRelay.WorkManagement.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/TeamRelay.Workforce/">
+    <Project Path="Modules/TeamRelay.Workforce/Domain/TeamRelay.Workforce.Domain.csproj" />
+    <Project Path="Modules/TeamRelay.Workforce/Application/TeamRelay.Workforce.Application.csproj" />
+    <Project Path="Modules/TeamRelay.Workforce/Infrastructure/TeamRelay.Workforce.Infrastructure.csproj" />
+    <Project Path="Modules/TeamRelay.Workforce/Api/TeamRelay.Workforce.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TeamRelay.ArchitectureTests/TeamRelay.ArchitectureTests.csproj" />
+    <Project Path="tests/TeamRelay.IntegrationTests/TeamRelay.IntegrationTests.csproj" />
+    <Project Path="tests/TeamRelay.UnitTests/TeamRelay.UnitTests.csproj" />
+  </Folder>
+  <Project Path="TeamRelay.Api/TeamRelay.Api.csproj" />
+</Solution>

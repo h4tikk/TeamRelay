@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Modules/TeamRelay.Communications/Domain/TeamRelay.Communications.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Communications/Application/TeamRelay.Communications.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Documents/Domain/TeamRelay.Documents.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Documents/Application/TeamRelay.Documents.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Identity/Domain/TeamRelay.Identity.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Identity/Application/TeamRelay.Identity.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Integrations/Domain/TeamRelay.Integrations.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Integrations/Application/TeamRelay.Integrations.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Payments/Domain/TeamRelay.Payments.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Payments/Application/TeamRelay.Payments.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Ticketing/Domain/TeamRelay.Ticketing.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Ticketing/Application/TeamRelay.Ticketing.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.WorkManagement/Domain/TeamRelay.WorkManagement.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.WorkManagement/Application/TeamRelay.WorkManagement.Application.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Workforce/Domain/TeamRelay.Workforce.Domain.csproj" />
+    <ProjectReference Include="../../Modules/TeamRelay.Workforce/Application/TeamRelay.Workforce.Application.csproj" />
+  </ItemGroup>
+</Project>

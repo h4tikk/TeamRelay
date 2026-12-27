@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Domain/TeamRelay.Ticketing.Domain.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/TeamRelay.BuildingBlocks/TeamRelay.BuildingBlocks.csproj" />
+  </ItemGroup>
+</Project>
